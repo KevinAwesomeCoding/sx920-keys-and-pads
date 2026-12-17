@@ -1,12 +1,12 @@
-# SX920 Keys and Pads v9
+# SX920 Keys and Pads v10
 
 A Yamaha PSR-SX920 expansion pack containing 30 voices.
 
 ## What changed
 
-- **v9:** Increased the held-note decay for the electric piano (**Ultra Soft Electric**) to **5.5 s**.
-- **v8:** Added natural held-note decay so voices stop even while the sustain pedal is held:
-  - Pianos / keys: **2.5 s** (Ultra Soft Electric: **5.5 s**)
+- **v10:** All piano/key voices now use a **5.5 s** held-note decay.
+- **v8–v9:** Added natural held-note decay so voices stop even while the sustain pedal is held:
+  - Pianos / keys: **5.5 s**
   - Basses: **2.5 s**
   - Synths / IDRA: **7 s**
   - Pads: **10 s** (Warm Pad Nord: **15 s**)
@@ -15,10 +15,10 @@ A Yamaha PSR-SX920 expansion pack containing 30 voices.
 
 ## Download
 
-Download `SX920_Keys_and_Pads_v9.ppi` from the [v4.0.0 release](https://github.com/KevinAwesomeCoding/sx920-keys-and-pads/releases/tag/v4.0.0).
+Download `SX920_Keys_and_Pads_v10.ppi` from the [v5.0.0 release](https://github.com/KevinAwesomeCoding/sx920-keys-and-pads/releases/tag/v5.0.0).
 
 - Size: 884,592,292 bytes
-- SHA-256: `05E04FF4B26E8533E7C3C6AC2E780E73E86D8870F62326998A9397E58C237591`
+- SHA-256: `47ADBA2B6DB0D1CCABCDDCB29E4DA7FDAEFE561E2F80064A89F80AE0414F4C40`
 
 ## Install on PSR-SX920
 
