@@ -1,28 +1,23 @@
-# SX920 Keys and Pads v7
+# SX920 Keys and Pads v8
 
 A Yamaha PSR-SX920 expansion pack containing 30 voices.
 
-## What changed in v7
+## What changed in v8
 
-- Shortened note release times so notes fade out naturally instead of hanging or overlapping after key release or voice changes:
-  - Pianos / keys: **0.50 s**
-  - Pads: **0.65–0.70 s**
-  - Synths / IDRA: **0.60 s**
-  - Basses: **0.25 s**
-- Kept the cleaned, phase-aligned loops and all 30 voices.
+- Added a natural held-note decay so voices stop even while the sustain pedal is held:
+  - Pianos / keys: **2.5 s**
+  - Basses: **2.5 s**
+  - Synths / IDRA: **7 s**
+  - Pads: **10 s** (Warm Pad Nord: **15 s**)
+  - Swells: **12 s**
+- Kept the cleaned, phase-aligned loops, short release tails, and all 30 voices.
 
 ## Download
 
-Download `SX920_Keys_and_Pads_v7.ppi` from the [v2.0.0 release](https://github.com/KevinAwesomeCoding/sx920-keys-and-pads/releases/tag/v2.0.0).
+Download `SX920_Keys_and_Pads_v8.ppi` from the [v3.0.0 release](https://github.com/KevinAwesomeCoding/sx920-keys-and-pads/releases/tag/v3.0.0).
 
 - Size: 884,592,292 bytes
-- SHA-256: `E32211BEAB559F81100A8BF8259ADA928E54B24E13FE2E67C9E580D700B5356B`
-
-### Soft Piano audio demos
-
-- [Soft Piano — no sustain (0.5 s release)](https://github.com/KevinAwesomeCoding/sx920-keys-and-pads/releases/download/v2.0.0/Soft_Piano_no_sustain_release_0.5s.wav)
-- [Soft Piano — with sustain (0.5 s release)](https://github.com/KevinAwesomeCoding/sx920-keys-and-pads/releases/download/v2.0.0/Soft_Piano_with_sustain_release_0.5s.wav)
-- [Soft Piano — sustain A/B demo (0.5 s release)](https://github.com/KevinAwesomeCoding/sx920-keys-and-pads/releases/download/v2.0.0/Soft_Piano_sustain_AB_demo_release_0.5s.wav)
+- SHA-256: `294894EBA0968DF3595713828EAD5549405B0FF3F0162846B8343E47AFF4C0BC`
 
 ## Install on PSR-SX920
 
