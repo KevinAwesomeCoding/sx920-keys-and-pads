@@ -1,19 +1,19 @@
-# SX920 Keys and Pads v18
+# SX920 Keys and Pads v19
 
 A Yamaha PSR-SX920 expansion pack containing 48 voices (combined Keys & Pads pack).
 
 ## What changed
 
-- **v18:** Combined 48-voice Keys & Pads pack, re-exported with Yamaha Expansion Manager's **full installation** option. The voice data is unchanged from v17.
-- Includes the 30-voice Keys & Pads pack and 18 additional pad/key voices.
-- The **unsupported-file error** reported with earlier combined-pack exports is still unverified on this re-export. Back up your installed expansion content before installing; installation can replace existing content.
+- **v19:** Balanced levels across all 48 voices using measured sample levels with clipping protection. **39 voices were boosted and 9 were reduced** (gain range −9.9 dB to +18.0 dB). Examples: An Ultra Soft Piano +18.0 dB, Soft Piano +3.7 dB, Felt Piano +2.1 dB, Ozone Piano +13.6 dB.
+- **v18:** Combined 48-voice Keys & Pads pack, exported with Yamaha Expansion Manager's full installation option (30 Keys & Pads voices plus 18 additional pad/key voices).
+- **Still needs testing on a PSR-SX920.** The unsupported-file installation error reported with earlier combined-pack exports remains unverified. Back up your installed expansion content before installing; installation can replace existing content.
 
 ## Download
 
-Download `SX920_Keys_and_Pads_48_v18.ppi` from the [v7.0.0 release](https://github.com/KevinAwesomeCoding/sx920-keys-and-pads/releases/tag/v7.0.0).
+Download `SX920_Keys_and_Pads_Level_v19.ppi` from the [v8.0.0 release](https://github.com/KevinAwesomeCoding/sx920-keys-and-pads/releases/tag/v8.0.0).
 
-- Size: 1,906,384,824 bytes
-- SHA-256: `CFE81EC17F33F3AE429C3C2C43C56E67D4D9F0D4A366AB8DA43F5E0722AC4992`
+- Size: 1,906,384,828 bytes
+- SHA-256: `EA8ECB96FE722C509B15B8B036502DB5A1C35B1589B41519E96CFD671699C561`
 
 ## Install on PSR-SX920
 
