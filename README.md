@@ -1,4 +1,15 @@
-# SX920 Keys and Pads v20
+# SX920 Keys and Pads v20 + Nord Velvet Grand XL v1
+
+## Nord Velvet Grand XL 6.1 (standalone)
+
+Download `SX920_Velvet_Grand_XL_v1.ppi` from the [Velvet Grand XL v1.0.0 release](https://github.com/KevinAwesomeCoding/sx920-keys-and-pads/releases/tag/v10.0.0).
+
+- Size: 820,525,232 bytes
+- SHA-256: `E82983407BDDCB25660AC01AF79030DBF6CED7EDAD7022550230229764BF3B7B`
+- 66 roots; 527 normal + 527 damper stereo keybank layers in 4 active waveforms (2,108 keybanks total); 44.1 kHz 16-bit; preserves Nord Velvet Grand XL class-5 normal/damper two-voice behavior.
+- Limitation: key-up release samples are not mapped; SX920 keyOffSound mapping was not identified.
+
+## Full 48-voice Keys and Pads pack (v20)
 
 A Yamaha PSR-SX920 expansion pack containing 48 voices (combined Keys & Pads pack).
 
